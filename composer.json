@@ -1,0 +1,63 @@
+{
+    "name": "devoton/qrcode",
+    "version": "0.1.0",
+    "description": "Open-source Laravel QR code generator with a native PHP engine for SVG, PNG and data URI output.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "php",
+        "qr code",
+        "qr-code",
+        "qr-code-generator",
+        "native-php",
+        "native qr engine",
+        "laravel qr code",
+        "php qr code",
+        "png",
+        "data-uri",
+        "packagist",
+        "svg",
+        "qr-code-svg"
+    ],
+    "homepage": "https://github.com/otontraore/qrcode",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Oton Traore",
+            "homepage": "https://otontraore.com",
+            "role": "Author"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/otontraore/qrcode",
+        "docs": "https://github.com/otontraore/qrcode",
+        "issues": "https://github.com/otontraore/qrcode/issues"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DevOton\\QrCode\\Tests\\": "tests/"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "DevOton\\QrCode\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DevOton\\QrCode\\QrCodeServiceProvider"
+            ],
+            "aliases": {
+                "DevOtonQrCode": "DevOton\\QrCode\\Facades\\DevOtonQrCode"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

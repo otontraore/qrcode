@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DevOton QR Code repository
+    url: https://github.com/otontraore/qrcode
+    about: Review the repository, README, changelog, and release notes before opening an issue.
+  - name: Author website
+    url: https://otontraore.com
+    about: Project website and public author profile.
